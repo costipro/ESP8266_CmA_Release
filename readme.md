@@ -10,7 +10,7 @@ ESP8266 CmA este o aplicație Windows pentru configurarea și testarea modulelor
 
 Instalatorul pentru Windows se află în [folderul Setup](Setup/).
 
-Ghidul utilizatorului se află în [fișierul app_info.pdf](PC_Soft/PDF_Files/).
+Ghidul utilizatorului se află în [fișierul app_info.pdf](PC_Soft/PDF_Files/app_info.pdf).
 
 ## English
 
@@ -22,4 +22,4 @@ ESP8266 CmA is a Windows app for setting up and testing ESP8266 modules with AT 
 
 The Windows installer is in the [Setup folder](Setup/).
 
-The user guide is available as [app_info.pdf](PC_Soft/PDF_Files/).
+The user guide is available as [app_info.pdf](PC_Soft/PDF_Files/app_info.pdf).
